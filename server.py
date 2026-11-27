@@ -19,11 +19,11 @@ import os
 import re
 from typing import Dict, Any
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 from detail import validate_input_data, call_ai_search_with_yazeka, call_web_search
 
 # Create an MCP server
-mcp = FastMCP(
+mcp = MCPServer(
     name="Yandex Search Api v2, web and generation"
 )
 
